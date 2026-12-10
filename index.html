@@ -3,80 +3,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="LUZARIO — The Art of Luxury. Discover premium men's and women's fashion.">
-<title>LUZARIO — The Art of Luxury</title>
+<meta name="theme-color" content="#070707">
+<meta name="description" content="LUZZARIO — The Art of Luxury. Discover men's and women's fashion.">
+<title>LUZZARIO — The Art of Luxury</title>
 <style>
-:root{--bg:#090909;--panel:#111;--gold:#c6a15b;--cream:#eee9df;--muted:#aaa49a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif}
-a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
-header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #29251e;position:sticky;top:0;background:#090909ed;backdrop-filter:blur(12px);z-index:10}
-.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:7px;color:var(--gold)}
-nav{display:flex;gap:30px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#ddd}
-nav a:hover,.text-link:hover{color:var(--gold)}.cart{border:1px solid #655333;padding:10px 15px;color:var(--gold);background:transparent;font-size:11px;letter-spacing:1px}
-.hero{min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:7% 8%;background:linear-gradient(90deg,#080808 0%,#0a0a0a 45%,#17130d 100%);position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #80683a55;border-radius:50%;right:8%;top:8%;box-shadow:0 0 0 55px #80683a0d,0 0 0 110px #80683a08}
-.eyebrow{color:var(--gold);font-size:10px;letter-spacing:5px;text-transform:uppercase}
-h1{font:normal clamp(48px,7vw,90px)/.98 Georgia,serif;letter-spacing:-2px;margin:25px 0}
-h1 span{color:var(--gold);font-style:italic}.hero p{max-width:410px;color:var(--muted);line-height:1.8;font-size:14px}
-.actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}.btn{padding:15px 23px;border:1px solid var(--gold);background:var(--gold);color:#090909;font-size:10px;letter-spacing:2px;text-transform:uppercase}.btn.outline{background:transparent;color:var(--cream)}
-.hero-art{height:470px;position:relative;z-index:1;display:flex;align-items:center;justify-content:center}
-.hero-art img{width:75%;height:100%;object-fit:cover;filter:grayscale(35%);opacity:.88}
-.hero-caption{position:absolute;bottom:18px;right:0;color:var(--gold);font:italic 18px Georgia,serif;letter-spacing:2px}
-section{padding:85px 8%}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font:normal clamp(32px,4vw,48px) Georgia,serif;margin:13px 0}.section-head p{color:var(--muted);font-size:13px}
-.collections{display:grid;grid-template-columns:1fr 1fr;gap:22px}.collection{height:460px;position:relative;overflow:hidden;background:#181818}.collection img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.collection:hover img{transform:scale(1.05)}.collection:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#000c)}.collection-info{position:absolute;z-index:1;bottom:30px;left:30px}.collection-info h3{font:normal 38px Georgia,serif;margin:0 0 12px}.text-link{font-size:10px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:6px}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#111;padding-bottom:20px}.product img{width:100%;height:340px;object-fit:cover;background:#222}.product h3{font:normal 19px Georgia,serif;margin:18px 16px 7px}.product p{margin:0 16px;color:var(--muted);font-size:12px}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin:18px 16px 0;color:var(--gold);font-size:13px}.add{background:transparent;color:var(--cream);border:1px solid #655333;padding:9px 12px;font-size:10px;letter-spacing:1px}
-.statement{text-align:center;background:#111;border-top:1px solid #29251e;border-bottom:1px solid #29251e}.statement blockquote{max-width:800px;margin:20px auto;font:normal clamp(25px,4vw,43px)/1.3 Georgia,serif}.statement blockquote span{color:var(--gold);font-style:italic}
-footer{padding:45px 8%;display:flex;justify-content:space-between;gap:25px;align-items:center;color:var(--muted);font-size:11px;letter-spacing:1px}.footer-logo{font:normal 22px Georgia,serif;letter-spacing:5px;color:var(--gold)}
-#toast{position:fixed;bottom:20px;right:20px;background:var(--gold);color:#111;padding:14px 20px;font-size:12px;display:none;z-index:20}
-@media(max-width:760px){header{padding:0 5%;height:68px}.logo{font-size:21px;letter-spacing:4px}nav{gap:12px;font-size:9px}nav a:nth-child(3){display:none}.cart{padding:8px}.hero{grid-template-columns:1fr;padding:70px 7%;min-height:auto}.hero-art{height:300px;margin-top:35px}.hero:after{width:300px;height:300px;right:5%;top:48%}section{padding:65px 6%}.collections{grid-template-columns:1fr}.collection{height:390px}.products{grid-template-columns:1fr 1fr}.product img{height:230px}.product h3{font-size:16px}footer{flex-direction:column;text-align:center}}
-@media(max-width:430px){nav a:nth-child(2){display:none}.products{grid-template-columns:1fr}.product img{height:330px}}
+:root{--gold:#c8a568;--cream:#f3eee5;--muted:#a9a198;--black:#070707}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--cream);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+header{height:76px;position:fixed;z-index:20;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:linear-gradient(#050505dc,transparent);border-bottom:1px solid #c8a56825}
+.logo{font:normal 25px Georgia,serif;letter-spacing:7px;color:var(--gold)}nav{display:flex;gap:28px;font-size:10px;letter-spacing:2px;text-transform:uppercase}nav a:hover{color:var(--gold)}.bag{border:1px solid #8d744a;background:transparent;color:var(--gold);padding:10px 14px;font-size:10px;letter-spacing:1px}
+.hero{height:100svh;min-height:650px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#302619 0,#100e0b 40%,#050505 78%)}
+#runway{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#050505b8,transparent 58%,#05050560),linear-gradient(0deg,#070707 0%,transparent 30%,#07070755 100%)}
+.hero-copy{position:absolute;z-index:2;left:9%;top:27%;max-width:530px;pointer-events:none}
+.eyebrow{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--gold)}
+h1{font:normal clamp(56px,9vw,116px)/.88 Georgia,serif;letter-spacing:-3px;margin:24px 0 20px;text-shadow:0 4px 30px #000}
+h1 span{display:block;color:var(--gold);font-style:italic;font-size:.78em;letter-spacing:1px}
+.hero-copy p{max-width:360px;color:#c3bcb2;font-size:13px;line-height:1.8}
+.ctas{display:flex;gap:13px;margin-top:28px;pointer-events:auto;flex-wrap:wrap}.btn{display:inline-block;padding:15px 22px;background:var(--gold);color:#100d08;font-size:10px;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--gold)}.btn.ghost{background:#09090955;color:var(--cream)}
+.scroll-note{position:absolute;z-index:3;bottom:28px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:4px;color:#c8a568;text-transform:uppercase}
+.scroll-note:after{content:"";display:block;width:1px;height:32px;background:var(--gold);margin:12px auto 0}
+section{padding:90px 8%}.section-head{text-align:center;margin-bottom:42px}.section-head .eyebrow{font-size:9px}.section-head h2{font:normal clamp(34px,5vw,54px) Georgia,serif;margin:14px 0}.section-head p{color:var(--muted);font-size:13px}
+.collections{display:grid;grid-template-columns:1fr 1fr;gap:22px}.collection{height:480px;position:relative;overflow:hidden;background:#17130e}.collection img{width:100%;height:100%;object-fit:cover;filter:brightness(.76);transition:transform .8s,filter .8s}.collection:hover img{transform:scale(1.05);filter:brightness(.95)}.collection:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#000d)}.collection-info{position:absolute;z-index:2;bottom:30px;left:30px}.collection-info h3{font:normal 42px Georgia,serif;margin:0 0 12px}.collection-info span{font-size:10px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:7px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#111;padding-bottom:18px}.product img{width:100%;height:340px;object-fit:cover}.product h3{font:normal 19px Georgia,serif;margin:18px 16px 7px}.product p{margin:0 16px;color:var(--muted);font-size:12px}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin:18px 16px 0;color:var(--gold);font-size:12px}.add{background:transparent;color:var(--cream);border:1px solid #806944;padding:9px 12px;font-size:9px;letter-spacing:1px}
+.manifesto{text-align:center;background:linear-gradient(120deg,#111,#090909);border-top:1px solid #c8a56825;border-bottom:1px solid #c8a56825}.manifesto blockquote{max-width:780px;margin:20px auto;font:normal clamp(27px,4vw,46px)/1.3 Georgia,serif}.manifesto em{color:var(--gold)}
+footer{padding:42px 8%;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:10px;letter-spacing:1px}.footlogo{font:normal 22px Georgia,serif;letter-spacing:5px;color:var(--gold)}
+#toast{position:fixed;z-index:30;bottom:20px;right:20px;background:var(--gold);color:#111;padding:14px 18px;font-size:12px;display:none}
+@media(max-width:760px){header{height:66px;padding:0 5%}.logo{font-size:20px;letter-spacing:4px}nav{gap:13px;font-size:9px}nav a:nth-child(3){display:none}.bag{padding:8px}.hero{min-height:700px}.hero-copy{left:7%;right:7%;top:25%;}.hero-copy p{max-width:290px}.hero:after{background:linear-gradient(90deg,#0505059c,transparent),linear-gradient(0deg,#070707 0%,transparent 35%,#07070755)}section{padding:65px 6%}.collections{grid-template-columns:1fr}.collection{height:390px}.products{grid-template-columns:1fr 1fr}.product img{height:230px}.product h3{font-size:16px}.product-bottom{gap:8px;flex-wrap:wrap}footer{flex-direction:column;text-align:center}}
+@media(max-width:430px){nav a:nth-child(2){display:none}.products{grid-template-columns:1fr}.product img{height:320px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header>
-  <a class="logo" href="#">LUZARIO</a>
-  <nav><a href="#men">Men</a><a href="#women">Women</a><a href="#new">New arrivals</a></nav>
-  <button class="cart" onclick="showCart()">BAG (<span id="count">0</span>)</button>
-</header>
-<main>
-  <div class="hero">
-    <div>
-      <div class="eyebrow">A new expression of elegance</div>
-      <h1>Wear the<br><span>exceptional.</span></h1>
-      <p>Considered silhouettes. Timeless confidence. Discover a refined wardrobe for every side of you.</p>
-      <div class="actions"><a class="btn" href="#men">Shop men</a><a class="btn outline" href="#women">Shop women</a></div>
-    </div>
-    <div class="hero-art">
-      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" alt="Luxury fashion editorial" onerror="this.src='https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85'">
-      <div class="hero-caption">The LUZARIO edit</div>
-    </div>
-  </div>
-
-  <section id="collections">
-    <div class="section-head"><div class="eyebrow">Discover your style</div><h2>Collections</h2><p>Distinctive pieces, made to define your presence.</p></div>
-    <div class="collections">
-      <a class="collection" id="men" href="#new"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&q=85" alt="Men's fashion"><div class="collection-info"><h3>For Him</h3><span class="text-link">Explore men's collection</span></div></a>
-      <a class="collection" id="women" href="#new"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" alt="Women's fashion"><div class="collection-info"><h3>For Her</h3><span class="text-link">Explore women's collection</span></div></a>
-    </div>
-  </section>
-
-  <section id="new">
-    <div class="section-head"><div class="eyebrow">Curated for you</div><h2>Selected pieces</h2><p>A preview collection. Replace these sample products with your real inventory.</p></div>
-    <div class="products">
-      <article class="product"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85" alt="Tailored jacket"><h3>Tailored Essential</h3><p>Men · Outerwear</p><div class="product-bottom"><span>Price to be announced</span><button class="add" onclick="addToBag('Tailored Essential')">ADD TO BAG</button></div></article>
-      <article class="product"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85" alt="Elegant dress"><h3>Evening Silhouette</h3><p>Women · Dresses</p><div class="product-bottom"><span>Price to be announced</span><button class="add" onclick="addToBag('Evening Silhouette')">ADD TO BAG</button></div></article>
-      <article class="product"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85" alt="Premium shirt"><h3>Signature Form</h3><p>Unisex · Essentials</p><div class="product-bottom"><span>Price to be announced</span><button class="add" onclick="addToBag('Signature Form')">ADD TO BAG</button></div></article>
-    </div>
-  </section>
-  <section class="statement"><div class="eyebrow">LUZARIO · The art of luxury</div><blockquote>“Style is not what you wear.<br>It is <span>how you arrive.</span>”</blockquote></section>
-</main>
-<footer><div class="footer-logo">LUZARIO</div><div>THE ART OF LUXURY</div><div>© 2026 LUZARIO. ALL RIGHTS RESERVED.</div></footer>
-<div id="toast"></div>
+<header><a class="logo" href="#">LUZZARIO</a><nav><a href="#men">Men</a><a href="#women">Women</a><a href="#edit">The Edit</a></nav><button class="bag" onclick="showBag()">BAG (<span id="bagCount">0</span>)</button></header>
+<section class="hero" aria-label="3D luxury fashion runway">
+<canvas id="runway"></canvas>
+<div class="hero-copy"><div class="eyebrow">An immersive fashion experience</div><h1>LUZZARIO<span>The Art of Luxury</span></h1><p>Where modern silhouettes meet timeless elegance. Discover a considered wardrobe for him and her.</p><div class="ctas"><a class="btn" href="#men">Explore Men</a><a class="btn ghost" href="#women">Explore Women</a></div></div>
+<div class="scroll-note">Scroll to discover</div>
+</section>
+<section id="edit"><div class="section-head"><div class="eyebrow">Discover your expression</div><h2>Two worlds. One signature.</h2><p>Curated fashion for every presence.</p></div><div class="collections">
+<a class="collection" id="men" href="#products"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&q=85" alt="Men's luxury fashion"><div class="collection-info"><h3>For Him</h3><span>Explore men's collection</span></div></a>
+<a class="collection" id="women" href="#products"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" alt="Women's luxury fashion"><div class="collection-info"><h3>For Her</h3><span>Explore women's collection</span></div></a>
+</div></section>
+<section id="products"><div class="section-head"><div class="eyebrow">The LUZZARIO selection</div><h2>Signature pieces</h2><p>Sample showcase items — add your real products, sizes and prices before taking orders.</p></div><div class="products">
+<article class="product"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85" alt="Tailored jacket"><h3>Tailored Essential</h3><p>Men · Outerwear</p><div class="product-bottom"><span>Price coming soon</span><button class="add" onclick="addBag('Tailored Essential')">ADD TO BAG</button></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85" alt="Evening dress"><h3>Evening Silhouette</h3><p>Women · Dresses</p><div class="product-bottom"><span>Price coming soon</span><button class="add" onclick="addBag('Evening Silhouette')">ADD TO BAG</button></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85" alt="Premium shirt"><h3>Signature Form</h3><p>Unisex · Essentials</p><div class="product-bottom"><span>Price coming soon</span><button class="add" onclick="addBag('Signature Form')">ADD TO BAG</button></div></article>
+</div></section>
+<section class="manifesto"><div class="eyebrow">LUZZARIO · Est. for the extraordinary</div><blockquote>Elegance is not an occasion.<br>It is <em>your signature.</em></blockquote></section>
+<footer><div class="footlogo">LUZZARIO</div><div>THE ART OF LUXURY</div><div>© 2026 LUZZARIO. ALL RIGHTS RESERVED.</div></footer><div id="toast"></div>
 <script>
-let bag=[];
-function addToBag(name){bag.push(name);document.getElementById('count').textContent=bag.length;toast(name+' added to your demo bag.')}
-function showCart(){if(!bag.length){toast('Your bag is currently empty.');return;}toast('Demo bag: '+bag.join(', '));}
-function toast(message){const el=document.getElementById('toast');el.textContent=message;el.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.style.display='none',2600);}
+let bag=[];function addBag(n){bag.push(n);document.getElementById('bagCount').textContent=bag.length;toast(n+' added to your demo bag')}function showBag(){toast(bag.length?'Demo bag: '+bag.join(', '):'Your bag is empty')}function toast(t){let e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window.tt);window.tt=setTimeout(()=>e.style.display='none',2600)}
 </script>
-</body>
-</html>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+const canvas=document.querySelector('#runway');
+try{
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x090806,.045);
+const camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,.1,100);camera.position.set(0,5.2,15);camera.lookAt(0,1.3,-2);
+scene.add(new THREE.AmbientLight(0xc9b99c,1.1));
+const key=new THREE.SpotLight(0xffe1ae,100,35,Math.PI/5,.55,1.2);key.position.set(-4,10,4);key.target.position.set(0,0,-5);scene.add(key,key.target);
+const fill=new THREE.PointLight(0xc69b54,28,25);fill.position.set(5,4,-5);scene.add(fill);
+const gold=new THREE.MeshStandardMaterial({color:0xb99456,metalness:.8,roughness:.25});
+const dark=new THREE.MeshStandardMaterial({color:0x171513,metalness:.35,roughness:.48});
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(22,42),new THREE.MeshStandardMaterial({color:0x0b0a08,metalness:.35,roughness:.32}));floor.rotation.x=-Math.PI/2;floor.position.set(0,-.12,-8);scene.add(floor);
+const platform=new THREE.Mesh(new THREE.BoxGeometry(5.2,.35,24),new THREE.MeshStandardMaterial({color:0x191612,metalness:.5,roughness:.3}));platform.position.set(0,-.05,-5);scene.add(platform);
+for(const x of [-2.48,2.48]){const strip=new THREE.Mesh(new THREE.BoxGeometry(.035,.025,23.8),gold);strip.position.set(x,.14,-5);scene.add(strip)}
+for(let i=0;i<8;i++){let z=3-i*3.7;for(let side of [-1,1]){let pillar=new THREE.Mesh(new THREE.CylinderGeometry(.08,.12,5.8,12),dark);pillar.position.set(side*5,2.8,z);scene.add(pillar);let lamp=new THREE.PointLight(0xd7ad69,7,7);lamp.position.set(side*4.5,4.9,z);scene.add(lamp);let ring=new THREE.Mesh(new THREE.TorusGeometry(.18,.025,8,24),gold);ring.rotation.x=Math.PI/2;ring.position.set(side*4.5,5,z);scene.add(ring)}}
+const mannequin=new THREE.Group();scene.add(mannequin);mannequin.position.set(0,.15,1.8);
+function part(parent,geo,mat,pos){let m=new THREE.Mesh(geo,mat);m.position.set(...pos);parent.add(m);return m}
+const torso=part(mannequin,new THREE.CapsuleGeometry(.48,.95,6,12),dark,[0,1.55,0]);torso.scale.set(.82,1,.5);
+part(mannequin,new THREE.SphereGeometry(.29,20,16),new THREE.MeshStandardMaterial({color:0x987b60,roughness:.8}),[0,2.55,0]);
+part(mannequin,new THREE.CylinderGeometry(.12,.14,.22,12),gold,[0,2.28,0]);
+const arms=[],legs=[];
+for(let s of [-1,1]){let a=part(mannequin,new THREE.CapsuleGeometry(.12,.72,5,10),dark,[s*.52,1.55,0]);a.rotation.z=-s*.16;arms.push(a);let l=part(mannequin,new THREE.CapsuleGeometry(.16,.78,5,10),dark,[s*.2,.48,0]);legs.push(l);part(mannequin,new THREE.BoxGeometry(.28,.12,.52),gold,[s*.2,.05,.13])}
+const particles=new THREE.BufferGeometry(),positions=[];for(let i=0;i<260;i++)positions.push((Math.random()-.5)*15,Math.random()*7-1,Math.random()*-28+5);particles.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));const dust=new THREE.Points(particles,new THREE.PointsMaterial({color:0xc8a568,size:.035,transparent:true,opacity:.7}));scene.add(dust);
+let pointerX=0,pointerY=0;addEventListener('pointermove',e=>{pointerX=(e.clientX/innerWidth-.5);pointerY=(e.clientY/innerHeight-.5)});
+const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);let t=clock.getElapsedTime();mannequin.position.z=1.8+Math.sin(t*.65)*.5;mannequin.position.x=Math.sin(t*.42)*.14;legs[0].rotation.x=Math.sin(t*3)*.35;legs[1].rotation.x=-Math.sin(t*3)*.35;arms[0].rotation.x=-Math.sin(t*3)*.22;arms[1].rotation.x=Math.sin(t*3)*.22;camera.position.x+=(pointerX*1.1-camera.position.x)*.025;camera.position.y+=(5.2-pointerY*.5-camera.position.y)*.025;camera.lookAt(pointerX*.4,1.3,-2);dust.rotation.y=t*.012;renderer.render(scene,camera)}animate();
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.7))});
+}catch(e){console.warn('3D preview unavailable on this device/browser',e)}
+</script>
+</body></html>
